@@ -3,14 +3,9 @@ package ke.don.mylibrary
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.pager.HorizontalPager
-import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -21,32 +16,36 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import my_great.mylibrary.generated.resources.Res
+import my_great.mylibrary.generated.resources.doechii_art
+import my_great.mylibrary.generated.resources.kendrick_art
+import my_great.mylibrary.generated.resources.tyler_art
+import org.jetbrains.compose.resources.DrawableResource
+import org.jetbrains.compose.resources.painterResource
 
 data class Player(
     val name: String,
-    val image: Int,
+    val image: DrawableResource,
     val tagLine: String
 )
 
 val tdeMafia = listOf<Player>(
     Player(
         name = "Kendrick Lamar",
-        image =  R.drawable.kendrick_art,
+        image =  Res.drawable.kendrick_art,
         tagLine = "Crazy, Scary, Spooky, Hilarious"
     ),
     Player(
         name = "Doechii",
-        image = R.drawable.doechii_art,
+        image = Res.drawable.doechii_art,
         tagLine = "Okay, cha-ching, I copped a new ring"
     ),
     Player(
         name = "Tyler the Creator",
-        image = R.drawable.tyler_art,
+        image = Res.drawable.tyler_art,
         tagLine = "Get love in the hood but i must leave"
     )
 )

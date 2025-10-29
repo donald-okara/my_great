@@ -1,4 +1,4 @@
-package ke.don.my_great.ui.theme
+package ke.don.my_great.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
